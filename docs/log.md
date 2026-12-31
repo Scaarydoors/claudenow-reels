@@ -18,3 +18,8 @@ Append-only. Newest entries at the bottom.
 - Adicionados `claude_now_two_step_codes.mp4` e `claude_now_impeccable.mp4` (raw URLs devolvem 200).
 - > ⚠️ `loudnorm` numa só passagem deu -16.2 LUFS; com duas passagens (`linear=true`, TP=-1) ficou em -14.4/-14.6.
 - > ⚠️ YouTube no Buffer Free só aceita `schedulingType: notification` ("Notify Me").
+
+## [2026-12-31] reels | year recap + Agent Skills
+
+- Adicionados `claude_now_year_recap.mp4` (Reflect, intervalo "Past year") e `claude_now_agent_skills.mp4` (addyosmani/agent-skills).
+- > ⚠️ loudnorm linear com alvo I=-13.2/TP=-0.3 dá ~-14.5 LUFS reais (os silêncios entre falas baixam a média).
