@@ -23,3 +23,9 @@ Append-only. Newest entries at the bottom.
 
 - Adicionados `claude_now_year_recap.mp4` (Reflect, intervalo "Past year") e `claude_now_agent_skills.mp4` (addyosmani/agent-skills).
 - > ⚠️ loudnorm linear com alvo I=-13.2/TP=-0.3 dá ~-14.5 LUFS reais (os silêncios entre falas baixam a média).
+
+## [2027-01-02] reels | January deadlines + Matt Pocock skills
+
+- Adicionados `claude_now_january_deadlines.mp4` e `claude_now_mattpocock_skills.mp4` (raw URLs devolvem 200).
+- > ⚠️ loudnorm linear com alvo I=-12.0/TP=-0.5 deu -14.5/-14.6 LUFS reais; com -13.2 ficou em -15.1.
+- > ⚠️ O Kokoro corre devagar com outro render em paralelo: gerar as vozes de cada reel em segundo plano (o limite de 2 min do shell corta a geração).
